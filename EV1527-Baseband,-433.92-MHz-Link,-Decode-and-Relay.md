@@ -1,5 +1,3 @@
-# EV1527 Baseband, 433.92 MHz Link, Decode and Relay
-
 Status: Hardware validation completed and documented.
 
 **Author:** Madhavkrishnan K S
