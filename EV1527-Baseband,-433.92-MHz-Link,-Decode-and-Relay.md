@@ -2,7 +2,7 @@
 
 Status: complete except for publication. Baseband generation, timing verification, RF link, decode of the generated and remote frames, and relay operation have all been demonstrated.
 
-**Author:** K.S. Madhavkrishnan
+**Author:** Madhavkrishnan K S
 **Task source:** Sanjeeb Mishra, Task-Based Learning Cohort 2 — "EV1527 Waveform Pattern generation using AFG & Arduino"
 **Reference:** `github.com/SanjeebMishra/TaskBasedLearningCohort1/wiki/Task-Based-Learning-Cohort-2`
 **Period covered:** 11–13 November 2026
