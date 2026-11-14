@@ -2,7 +2,7 @@
 
 Status: Hardware validation completed and documented.
 
-**Author:** K.S. Madhavkrishnan  
+**Author:** Madhavkrishnan K S
 **Task Reference:** [Task-Based Learning Cohort 2 — EV1527 Waveform Pattern Generation](https://github.com/SanjeebMishra/TaskBasedLearningCohort1/wiki/Task-Based-Learning-Cohort-2) (Mentor: Sanjeeb Mishra)  
 **Period Covered:** 11–13 November 2026  
 
